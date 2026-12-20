@@ -1,0 +1,10 @@
+{
+  "name": "nlp-breathwork-coach",
+  "version": "0.1.0",
+  "description": "Self-coaching with Neuro-Linguistic Programming and breathwork. Claude works to NLP Practitioner standards: well-formed outcomes, Meta Model questioning, reframing, anchoring, swish, submodalities and perceptual positions, plus evidence-informed breathing protocols with safety screening. Optional session journal in Google Docs.",
+  "author": {
+    "name": "Nandan"
+  },
+  "license": "MIT",
+  "keywords": ["nlp", "neuro-linguistic-programming", "breathwork", "coaching", "self-coaching", "wellbeing", "journal"]
+}

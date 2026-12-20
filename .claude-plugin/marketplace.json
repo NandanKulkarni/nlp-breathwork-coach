@@ -1,0 +1,16 @@
+{
+  "name": "nlp-breathwork-coach",
+  "description": "Marketplace for the nlp-breathwork-coach plugin: self-coaching with NLP and breathwork.",
+  "owner": {
+    "name": "Nandan"
+  },
+  "plugins": [
+    {
+      "name": "nlp-breathwork-coach",
+      "source": "./",
+      "description": "Self-coaching with NLP techniques and breathwork, with an optional Google Docs session journal.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

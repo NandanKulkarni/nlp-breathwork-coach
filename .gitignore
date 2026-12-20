@@ -1,0 +1,13 @@
+# Local, per-user settings (journal doc IDs etc.). Never commit these.
+*.local.json
+*.local.md
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
